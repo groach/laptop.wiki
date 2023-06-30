@@ -10,6 +10,9 @@ make install
 ## postgis
 
 ```
+brew install geos
+brew install proj
+
 sudo mkdir /opt/postgis
 sudo chown $(whoami):admin /opt/postgis
 cd /opt
