@@ -7,11 +7,10 @@ make
 make install
 ```
 
-## postgis
+## postgis latest version for pg 15
 
 ```
-brew install geos
-brew install proj
+brew install postgis
 
 sudo mkdir /opt/postgis
 sudo chown $(whoami):admin /opt/postgis
